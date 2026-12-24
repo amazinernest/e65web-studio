@@ -1,0 +1,294 @@
+[
+ {
+  "id": "websites",
+  "slug": "websites",
+  "name": "Website and eCommerce Development",
+  "h": "Websites designed to move your business forward.",
+  "d": "Your website is often the first impression people have of your business. We design, build, and maintain professional websites, from corporate sites and WordPress platforms to full ecommerce stores, all responsive, fast, and built to grow with you.",
+  "c": [
+   "Corporate websites",
+   "Business websites",
+   "Institutional websites",
+   "eCommerce and online stores",
+   "WordPress development",
+   "WooCommerce and Shopify",
+   "Landing pages",
+   "Portfolio websites",
+   "Custom development",
+   "Website redesign",
+   "Plugin and theme customisation",
+   "Payment gateway integration",
+   "Membership websites",
+   "Learning management systems",
+   "Integrations",
+   "Performance optimisation",
+   "SEO foundations"
+  ],
+  "why": "Your website is the centre of your digital presence. It is where customers check your credibility, learn about your services, and decide whether to get in touch. A poorly designed or outdated website costs you business every day, while a well built one works for you around the clock.",
+  "ap": "We start by understanding your business, your customers, and your goals. From there we plan the structure, design the interface, build the site on the right platform, whether custom code, WordPress, or an ecommerce engine, and launch it ready for traffic.",
+  "inc": [
+   [
+    "Custom and responsive design",
+    "Every site is designed from scratch to match your brand and look great on any screen size."
+   ],
+   [
+    "WordPress and CMS development",
+    "Content management systems that let you update pages, posts, and products without a developer."
+   ],
+   [
+    "eCommerce and online stores",
+    "WooCommerce, Shopify, and custom store builds with payment gateways, product catalogues, and order management."
+   ],
+   [
+    "Performance and SEO foundations",
+    "Fast loading times, clean code, and search engine ready structure from day one."
+   ],
+   [
+    "Integrations",
+    "Payment processors, booking systems, CRMs, email platforms, and third party tools connected to your site."
+   ],
+   [
+    "Ongoing support",
+    "We do not disappear after launch. Hosting advice, updates, and technical support are part of the service."
+   ]
+  ]
+ },
+ {
+  "id": "design",
+  "slug": "ui-ux-design",
+  "name": "UI/UX Design",
+  "h": "Digital experiences that make sense to people.",
+  "d": "Great design is more than appearance. It is about understanding how people interact with digital products and making those interactions intuitive, useful, and enjoyable. We design interfaces that balance visual quality with functionality.",
+  "c": [
+   "User interface design",
+   "User experience design",
+   "Website interface design",
+   "Mobile interface design",
+   "User research",
+   "Wireframing",
+   "Interactive prototyping",
+   "Design systems",
+   "Usability improvements",
+   "Product interface redesign"
+  ],
+  "why": "A product can have powerful features and still fail because people cannot figure out how to use it. Good design removes confusion, reduces support requests, and makes people want to come back. It is the difference between software people tolerate and software people recommend.",
+  "ap": "We research your users, map their tasks, sketch solutions on paper, and build interactive prototypes you can test before a single line of code is written. Every decision is tested against real user needs.",
+  "inc": [
+   [
+    "User research",
+    "Interviews, surveys, and observation to understand what your users actually need."
+   ],
+   [
+    "Wireframing",
+    "Low fidelity layouts that define structure and flow before visual design begins."
+   ],
+   [
+    "Interactive prototyping",
+    "Clickable prototypes you can share with stakeholders and test with real users."
+   ],
+   [
+    "Visual design",
+    "Pixel perfect interfaces with consistent colour, typography, spacing, and brand identity."
+   ],
+   [
+    "Design systems",
+    "Reusable component libraries that keep your product consistent as it grows."
+   ],
+   [
+    "Usability review",
+    "Expert evaluation of your existing product with clear, prioritised recommendations."
+   ]
+  ]
+ },
+ {
+  "id": "mobile",
+  "slug": "mobile-apps",
+  "name": "Mobile Application Development",
+  "h": "Ideas deserve more than a screen.",
+  "d": "We help businesses transform ideas into practical mobile applications designed around real user needs. From business applications to educational platforms, we develop mobile experiences that make services more accessible and convenient.",
+  "c": [
+   "Android applications",
+   "iOS applications",
+   "Cross platform applications",
+   "Business applications",
+   "Educational applications",
+   "Custom mobile solutions",
+   "Application integrations",
+   "Maintenance and updates"
+  ],
+  "why": "People spend more time on their phones than on any other device. A mobile app puts your business in their pocket, available instantly, even offline. Whether it is a customer facing tool or an internal system, the right app saves time, reduces friction, and opens new channels.",
+  "ap": "We scope the idea with you, design the experience for small screens first, build on the right platform for your budget and audience, and test thoroughly before release.",
+  "inc": [
+   [
+    "Android and iOS development",
+    "Native and cross platform apps for both major platforms."
+   ],
+   [
+    "Business applications",
+    "Internal tools, dashboards, field apps, and workflow automation."
+   ],
+   [
+    "Educational applications",
+    "Learning platforms, assessment tools, and student engagement apps."
+   ],
+   [
+    "Integrations",
+    "Payments, maps, push notifications, SMS, social login, and connections to your existing systems."
+   ],
+   [
+    "App store launch",
+    "We handle the submission process, store listing, and approval for Google Play and the App Store."
+   ],
+   [
+    "Maintenance and updates",
+    "Bug fixes, OS compatibility updates, and feature improvements after launch."
+   ]
+  ]
+ },
+ {
+  "id": "marketing",
+  "slug": "marketing-seo",
+  "name": "Digital Marketing and SEO",
+  "h": "Reach the right audience and grow your business.",
+  "d": "We plan and run digital marketing campaigns that bring measurable results. From SEO and paid advertising to content creation and email marketing, we help you get found, attract leads, and convert customers.",
+  "c": [
+   "SEO audits and strategy",
+   "Keyword research",
+   "On page and technical SEO",
+   "Local SEO and Google Business Profile",
+   "Google Ads management",
+   "Social media advertising",
+   "Email marketing and automation",
+   "Content strategy and copywriting",
+   "Blog writing and SEO content",
+   "Campaign analytics and reporting",
+   "Conversion rate optimisation",
+   "Remarketing and retargeting",
+   "Landing page campaigns",
+   "Lead generation",
+   "Link building"
+  ],
+  "why": "Building a great website is only half the job. If your ideal customers cannot find you when they search, or your campaigns are not reaching the right people, you are leaving money on the table. Digital marketing and SEO bring the right visitors to your door.",
+  "ap": "We audit your current position, research your market and competitors, then build a strategy that combines search visibility, paid advertising, and content to drive measurable results month after month.",
+  "inc": [
+   [
+    "SEO audits and strategy",
+    "A full technical and content audit of your site with a clear action plan to improve rankings."
+   ],
+   [
+    "On page and technical SEO",
+    "Optimised titles, meta descriptions, headings, site speed, mobile friendliness, and structured data."
+   ],
+   [
+    "Local SEO",
+    "Google Business Profile setup and optimisation so local customers find you first."
+   ],
+   [
+    "Google and social advertising",
+    "Targeted paid campaigns on Google, Facebook, Instagram, and LinkedIn to generate leads and sales."
+   ],
+   [
+    "Content writing and blogs",
+    "SEO optimised articles, landing page copy, product descriptions, and email campaigns."
+   ],
+   [
+    "Analytics and reporting",
+    "Monthly reports showing traffic, rankings, leads, and return on investment."
+   ]
+  ]
+ },
+ {
+  "id": "social",
+  "slug": "social-media",
+  "name": "Social Media Management",
+  "h": "Build a brand people recognise and remember.",
+  "d": "A consistent digital presence goes beyond having a website. We help brands communicate effectively, create meaningful content, and maintain a recognisable presence across social media platforms.",
+  "c": [
+   "Social media strategy",
+   "Content planning",
+   "Account management",
+   "Creative content design",
+   "Brand communication",
+   "Copywriting",
+   "Content calendars",
+   "Audience engagement",
+   "Social media optimisation",
+   "Performance reporting"
+  ],
+  "why": "Social media is where your customers spend their time. A consistent, well managed presence builds recognition, trust, and a direct line to your audience. Without it, you are invisible in the spaces where buying decisions are influenced every day.",
+  "ap": "We learn your brand voice, plan a content calendar, create the posts, manage your accounts, and report on what is working so every month is better than the last.",
+  "inc": [
+   [
+    "Social media strategy",
+    "A documented plan covering platforms, audience, posting frequency, tone, and goals."
+   ],
+   [
+    "Content creation",
+    "Graphic posts, carousels, short videos, stories, and captions tailored to each platform."
+   ],
+   [
+    "Account management",
+    "Daily monitoring, community replies, and engagement with your audience."
+   ],
+   [
+    "Content calendars",
+    "Planned and scheduled content so your accounts are never empty."
+   ],
+   [
+    "Paid social support",
+    "Boosted posts and targeted ad campaigns to extend your reach."
+   ],
+   [
+    "Performance reporting",
+    "Monthly analytics showing growth, engagement, reach, and recommendations."
+   ]
+  ]
+ },
+ {
+  "id": "maintenance",
+  "slug": "maintenance",
+  "name": "Website Maintenance and Support",
+  "h": "Keep your website secure, fast, and up to date.",
+  "d": "A website needs regular care to perform well. We provide ongoing maintenance, security monitoring, updates, and technical support so you can focus on running your business while we keep your digital presence in top shape.",
+  "c": [
+   "Regular updates and patches",
+   "Security monitoring",
+   "Malware removal",
+   "Performance optimisation",
+   "Uptime monitoring",
+   "Content updates",
+   "Backup management",
+   "SSL certificate management",
+   "Bug fixes",
+   "Monthly reporting"
+  ],
+  "why": "A website that is not maintained becomes a liability. Outdated plugins create security holes, slow pages drive visitors away, and broken features damage your credibility. Regular maintenance protects your investment and keeps your site working as hard as you do.",
+  "ap": "We set up monitoring, schedule regular updates, run security scans, and keep backups so that problems are caught early and fixed fast, often before you even notice them.",
+  "inc": [
+   [
+    "Updates and patches",
+    "WordPress core, plugin, theme, and framework updates applied and tested regularly."
+   ],
+   [
+    "Security monitoring",
+    "Firewalls, malware scans, and vulnerability checks to keep your site safe."
+   ],
+   [
+    "Performance optimisation",
+    "Speed audits, image compression, caching, and database cleanup for fast load times."
+   ],
+   [
+    "Backup management",
+    "Automated backups stored securely so your site can be restored at any time."
+   ],
+   [
+    "Content updates",
+    "Text changes, image swaps, new pages, and minor layout adjustments."
+   ],
+   [
+    "Monthly reporting",
+    "A clear summary of what was done, uptime stats, and any recommendations."
+   ]
+  ]
+ }
+]

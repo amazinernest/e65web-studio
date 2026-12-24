@@ -1,27 +1,31 @@
-E65WEB STUDIO WEBSITE: UPLOAD GUIDE
+E65WEB STUDIO WEBSITE
 
 WHAT IS IN THIS FOLDER
-index.html   The whole website (all pages are inside it)
-assets/      Logo and project screenshots
-robots.txt   Lets search engines visit the site
-.htaccess    Optional speed settings for Apache hosting
+index.html            Home page
+work/                 Portfolio page and one folder for each case study
+services/             Services page and one folder for each service
+about/  contact/      About page and the project brief form
+404.html              Shown when a page does not exist
+assets/               Logo, fonts, styles, scripts and project screenshots
+tools/                Page content and the script that builds the pages
 
-HOW TO UPLOAD (cPanel)
-1. Log in to your hosting control panel and open File Manager.
-2. Open the public_html folder (or the folder of your domain).
-3. Upload the contents of this folder: index.html, the assets folder, robots.txt and .htaccess.
-   Keep the assets folder next to index.html.
-4. Visit your domain. The home page should appear.
-5. Turn on the free SSL certificate in your host (often called AutoSSL or Let's Encrypt).
+HOW IT GOES LIVE
+Every push to the main branch on GitHub is published by Vercel.
+To host it on cPanel instead, upload everything except the tools folder to public_html.
 
-TEST THE FORM
-1. Open your live domain and go to Start a Project.
-2. Fill in the questionnaire and press Send brief.
-3. Check the inbox you registered with Web3Forms, and the spam folder.
-4. In your Web3Forms dashboard you can limit the access key to your domain to reduce spam.
+EDITING
+Case studies    tools/content/projects.mjs
+Services        tools/content/services.json
+Form questions  tools/content/brief.json, and the same text in assets/contact.js
+Other pages     tools/build.mjs
+After a change, run:  node tools/build.mjs
+Then commit and push. Do not edit the index.html files by hand, because the next build replaces them.
 
-EDITING LATER
-Page text lives inside index.html. Ask Claude to make changes and re-upload the file.
+ADDING A PROJECT
+1. Add three screenshots to assets/work as name-1.webp, name-2.webp and name-3.webp, about 1434 pixels wide.
+   Add a 760 pixel wide copy of each, named name-1-sm.webp and so on.
+2. Copy an entry in tools/content/projects.mjs and change the text and colours.
+3. Run the build.
 
-KNOWN LIMITS
-Pages use address links such as /#services. They work on any host, but search engines treat the site as one page. Ask for a version with separate page addresses when you are ready for stronger SEO.
+THE FORM
+Briefs are sent through Web3Forms to the inbox registered there. If sending fails, the visitor's email app opens instead.
