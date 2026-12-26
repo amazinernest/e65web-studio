@@ -14,8 +14,14 @@ var q=false;function tick(){q=false;h.classList.toggle("on",scrollY>20);wa.class
 addEventListener("scroll",function(){if(!q){q=true;requestAnimationFrame(tick)}},{passive:true});addEventListener("resize",tick);tick();
 // The floating tiles drift a little with the pointer
 if(hm&&!rm&&matchMedia("(hover:hover)").matches){var ts=all(".hero .ti");hm.addEventListener("pointermove",function(e){var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;ts.forEach(function(t,i){var k=[26,-20,-30,24][i];t.style.setProperty("--x",x*k+"px");t.style.setProperty("--y",y*k+"px")})})}
+// Selected work: the picture follows the name you point at
+var sw=all(".show li");sw.forEach(function(l){function on(){sw.forEach(function(x){x.classList.toggle("on",x==l)})}l.addEventListener("pointerenter",on);l.addEventListener("focusin",on)});
+// Steps: the line fills as you read down
+var tl=$(".tlm ol");if(tl){var tls=all(".tlm li"),line=function(){var r=tl.getBoundingClientRect(),m=innerHeight*.62;tl.style.setProperty("--p",Math.min(1,Math.max(0,(m-r.top)/(r.height-120))));tls.forEach(function(l){l.classList.toggle("on",l.getBoundingClientRect().top<m)})};addEventListener("scroll",function(){requestAnimationFrame(line)},{passive:true});addEventListener("resize",line);line()}
+// Service finder
+var pb=all(".pick button");pb.forEach(function(b){b.addEventListener("click",function(){pb.forEach(function(x){x.setAttribute("aria-pressed",x==b)});all(".pick a").forEach(function(a){a.hidden=a.id!="pk-"+b.dataset.s})})});
 // Project filter
-var fb=all(".flt button"),pj=all("#pj .pc");function flt(f){var n=0;pj.forEach(function(p){var s=f=="all"||p.dataset.c==f;p.hidden=!s;if(s)n++});fb.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.f==f)});return n}
+var fb=all(".flt button"),pj=all("#pj .pc");function flt(f){var n=0;pj.forEach(function(p){var s=f=="all"||p.dataset.c==f;p.hidden=!s;if(s)n++});fb.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.f==f)});$("#pj").classList.toggle("all",f=="all");return n}
 fb.forEach(function(b){b.addEventListener("click",function(){var n=flt(b.dataset.f);$("#fs").textContent=n+" projects shown"})});
 // What the quote covers
 var sg=all(".seg button");sg.forEach(function(b,i){b.addEventListener("click",function(){sg.forEach(function(x){x.setAttribute("aria-pressed",x==b)});all(".pl .ex").forEach(function(x){x.hidden=!i})})});
