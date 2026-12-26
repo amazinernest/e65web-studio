@@ -5,6 +5,8 @@ const root=path.join(path.dirname(fileURLToPath(import.meta.url)),'..');
 const S=JSON.parse(fs.readFileSync(path.join(root,'tools/content/services.json'),'utf8'));
 const SITE='https://www.e65web.com.ng',N=P.length;
 const hash=f=>createHash('sha1').update(fs.readFileSync(path.join(root,f))).digest('hex').slice(0,8);
+// Pictures carry a version so a replaced file is never served from an old cache
+const vm={},ver=f=>vm[f]??=hash(f);
 const V={css:hash('assets/site.css'),js:hash('assets/site.js'),cj:hash('assets/contact.js')};
 const dim=f=>{const b=fs.readFileSync(path.join(root,f));return [b.readUInt16LE(26)&0x3fff,b.readUInt16LE(28)&0x3fff]};
 const AR='<svg class="ar" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg>';
@@ -67,11 +69,11 @@ ${cta?`<section class="sec cta"><div class="wrap"><div class="cbox"><img src="/a
 </body>
 </html>
 `.replace(/\n\n+/g,'\n');
- const f=nf?'404.html':path.join(u.slice(1),'index.html');fs.mkdirSync(path.dirname(path.join(root,f)),{recursive:true});fs.writeFileSync(path.join(root,f),html)}
+ const f=nf?'404.html':path.join(u.slice(1),'index.html');fs.mkdirSync(path.dirname(path.join(root,f)),{recursive:true});fs.writeFileSync(path.join(root,f),html.replace(/\/assets\/(?:art|covers|work|logos)\/[\w-]+\.webp/g,m=>`${m}?v=${ver(m.slice(1))}`))}
 
 // Shared sections
 const hd=(t,p='',x='')=>`<div class="hd"><h2 class="h2">${t}</h2>${p||x?`<div>${p?`<p>${p}</p>`:''}${x}</div>`:''}</div>`;
-const LG={krosk:[329,19],nwiu:[403,65],vrosk:[219,133],ijf:[387,91],induc:[372,154],omaaf:[140,140],omnicbt:[158,35],ballotly:[103,29]};
+const LG={krosk:[329,19],nwiu:[403,65],vrosk:[219,133],ijf:[387,91],induc:[372,154],omaaf:[140,140],omnicbt:[230,58],ballotly:[103,29]};
 const logos=`<section class="lgs" aria-label="Clients and products"><div class="run"><div>${[0,1].map(k=>`<ul${k?' aria-hidden="true"':''}>${P.map(p=>`<li class="l-${p.id}"><img src="/assets/logos/${p.id}.webp" alt="${k?'':p.name}" width="${LG[p.id][0]}" height="${LG[p.id][1]}">${p.id=='omaaf'?'<span>OMA Adolescent<br>Foundation</span>':''}</li>`).join('')}</ul>`).join('')}</div></div></section>`;
 const servs=(t='Our Services',h='h3')=>`<section class="sec"><div class="wrap">${t?hd(t,'Six services from one studio, from first design to long term care.'):''}<div class="g3">${S.map(s=>`<a class="sc" href="${su(s)}"><span class="il"><img src="/assets/art/${s.id}.webp" alt="" width="760" height="570" loading="lazy"></span><${h}>${short[s.id]}</${h}><p>${first(s.d)}</p><span class="mo">See what is included ${GO}</span></a>`).join('')}</div></div></section>`;
 const CAT={krosk:'business',vrosk:'business',induc:'business',nwiu:'cause',ijf:'cause',omaaf:'cause',omnicbt:'software',ballotly:'software'};
