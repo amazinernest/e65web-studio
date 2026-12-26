@@ -1,0 +1,36 @@
+# E65web Studio
+
+> E65web Studio is a web design and software studio in Lagos, Nigeria, run by Dr. Ernest Okpako. It designs and builds websites, web platforms and mobile apps for businesses, schools and foundations in Nigeria and beyond.
+
+- Official website: https://www.e65web.com.ng/
+- WhatsApp and phone: +234 808 933 6259
+- Email: e65web@gmail.com
+- Prices: quoted in naira after a short brief
+
+## Services
+- [Website and eCommerce Development](https://www.e65web.com.ng/services/websites/): Company sites, online stores and landing pages that load fast, work on phones and are easy to update.
+- [UI/UX Design](https://www.e65web.com.ng/services/ui-ux-design/): Screens planned around the people who use them, so every page and button makes sense the first time.
+- [Mobile Application Development](https://www.e65web.com.ng/services/mobile-apps/): Android and iPhone apps for businesses and schools, from the first sketch to the app store.
+- [Digital Marketing and SEO](https://www.e65web.com.ng/services/marketing-seo/): Search, content and paid campaigns that help the right people find you, with clear monthly numbers.
+- [Social Media Management](https://www.e65web.com.ng/services/social-media/): Planned posts, designed graphics and replies to your community, so your pages never go quiet.
+- [Website Maintenance and Support](https://www.e65web.com.ng/services/maintenance/): Updates, backups, security checks and small changes, so your site stays safe and current.
+
+## Work
+- [Krosk Partners](https://www.e65web.com.ng/work/krosk-partners/): A trading desk website that lets clients check a level before they call.
+- [No Woman Is Ugly](https://www.e65web.com.ng/work/no-woman-is-ugly/): A global movement with a voice loud enough to match its message.
+- [OmniCBT](https://www.e65web.com.ng/work/omnicbt/): Set, sit and mark exams online, with live supervision. Built and run by E65web Studio.
+- [Vrosk Energies](https://www.e65web.com.ng/work/vrosk-energies/): Twelve service lines, made simple to explore.
+- [IJF Foundation](https://www.e65web.com.ng/work/ijf-foundation/): Helping young people in Imesi Ile learn, lead and succeed.
+- [Induc Nigeria](https://www.e65web.com.ng/work/induc-nigeria/): Five technical disciplines, explained in plain language.
+- [OMA Adolescent Foundation](https://www.e65web.com.ng/work/oma-adolescent-foundation/): Mental health and sex education for teenagers in Ogbomosho.
+- [Lecture Register](https://www.e65web.com.ng/work/lecture-register/): Schedule a class, share a link and download the register. Built and run by E65web Studio.
+
+## Guides
+- [What to ask before you pay for a website in Nigeria](https://www.e65web.com.ng/guides/before-you-pay-for-a-website/): Eight plain questions to ask any web designer in Nigeria before you pay, and what a good answer sounds like.
+- [How to run online exams when the network or power fails](https://www.e65web.com.ng/guides/online-exams-network-and-power/): What should happen to candidates when the network drops or the light goes during a computer based test, from the team behind OmniCBT.
+
+## More
+- [About](https://www.e65web.com.ng/about/)
+- [Pricing](https://www.e65web.com.ng/pricing/)
+- [Questions](https://www.e65web.com.ng/faq/)
+- [Contact](https://www.e65web.com.ng/contact/)
