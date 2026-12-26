@@ -12,7 +12,7 @@ Website and case studies for E65web, a web and digital product studio in Nigeria
 | --- | --- |
 | [<img src="assets/work/omnicbt-1-sm.webp" alt="OmniCBT" width="400">](https://www.e65web.com.ng/work/omnicbt/)<br>**OmniCBT** | [<img src="assets/work/vrosk-1-sm.webp" alt="Vrosk Energies" width="400">](https://www.e65web.com.ng/work/vrosk-energies/)<br>**Vrosk Energies** |
 | [<img src="assets/work/ijf-1-sm.webp" alt="IJF Foundation" width="400">](https://www.e65web.com.ng/work/ijf-foundation/)<br>**IJF Foundation** | [<img src="assets/work/induc-1-sm.webp" alt="Induc Nigeria" width="400">](https://www.e65web.com.ng/work/induc-nigeria/)<br>**Induc Nigeria** |
-| [<img src="assets/work/omaaf-1-sm.webp" alt="OMA Adolescent Foundation" width="400">](https://www.e65web.com.ng/work/oma-adolescent-foundation/)<br>**OMA Adolescent Foundation** | [<img src="assets/work/ballotly-1-sm.webp" alt="Ballotly" width="400">](https://www.e65web.com.ng/work/ballotly/)<br>**Ballotly** |
+| [<img src="assets/work/omaaf-1-sm.webp" alt="OMA Adolescent Foundation" width="400">](https://www.e65web.com.ng/work/oma-adolescent-foundation/)<br>**OMA Adolescent Foundation** | [<img src="assets/work/lecture-1-sm.webp" alt="Lecture Register" width="400">](https://www.e65web.com.ng/work/lecture-register/)<br>**Lecture Register** |
 
 ## Built with
 
