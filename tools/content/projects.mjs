@@ -109,5 +109,16 @@ export default [
  ap:'We started with one question: what does a speaker need in the middle of a sentence? Large words, one clear reading line, and a way to slow down or pause without searching for a button. Everything else stays out of sight until it is needed.',
  so:'A teleprompter that opens in the browser and floats in a small window above other apps. Scripts come in from a PDF, a Word document or a text file, and they are read and saved on the speaker’s own device.',
  f:[['Floats on top','A small window with the script stays above Zoom, Google Meet or a recorder.'],['Your own pace','Choose the words per minute, or enter the time you have and let it work out the speed.'],['Opens your files','Upload a PDF, a Word document or a text file, or paste the words in.'],['Private by design','Files are read on your own device. There is no account to create.'],['Reminders in the script','Notes in square brackets, like [smile], are dimmed and left out of the count.'],['Browser or extension','Use it on the web, or add it to Chrome and control it with keyboard shortcuts.']],
- cap:['Large words, one reading line and the controls within reach.','Four steps take a first time user from script to live call.']}
+ cap:['Large words, one reading line and the controls within reach.','Four steps take a first time user from script to live call.']},
+{id:'qr',slug:'e65-qr',name:'E65 QR',url:'https://e65qr.vercel.app/',tags:['Web tool','Software product'],
+ bg:'#FFD21F',fg:'#17130A',accent:'#2036E0',
+ line:'A free QR code maker whose codes never expire.',
+ h:'Print the code once and let it keep working.',
+ ov:'E65 QR makes QR codes for links, WhatsApp chats, Wi-Fi, contact cards and more. We designed and built the product, and it is free for anyone to use, with no account.',
+ sector:'Small business and events',role:'Product design and software development',
+ ch:'Some QR code services send every scan through their own server first. If the plan ends or the company closes, a code already printed on a menu, a banner or a product can stop working.',
+ ap:'We took the server out of the scan. The link is drawn into the code itself, so a phone reads it straight from the picture. Then we kept the page to one screen: say what the code should open, choose how it looks, and download it.',
+ so:'A QR code maker that opens in the browser and works on a phone or a computer. The finished codes do not depend on our website, so they keep working even if it is offline.',
+ f:[['Eight kinds of code','Link, WhatsApp, Wi-Fi, contact card, phone, email, SMS and plain text.'],['Your own look','Choose the colours and shape, add a logo, and put a caption such as “Scan to order” underneath.'],['Ready for print','Download a PNG up to 4096 pixels wide, or an SVG that stays sharp at any size.'],['Colour warnings','The page warns you when the colours you chose may be hard for a phone to read.'],['Private by design','Codes are made on your own device. Links, passwords and contacts are not sent anywhere.'],['Nigerian numbers','Type 0803 the way you always do, and the code stores it with +234.']],
+ cap:['A WhatsApp code with its own colour, shape and caption.','A plain explanation of why the codes do not expire.']}
 ];

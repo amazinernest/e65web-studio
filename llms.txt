@@ -26,6 +26,7 @@
 - [OMA Adolescent Foundation](https://www.e65web.com.ng/work/oma-adolescent-foundation/): Mental health and sex education for teenagers in Ogbomosho.
 - [Lecture Register](https://www.e65web.com.ng/work/lecture-register/): Schedule a class, share a link and download the register. Built and run by E65web Studio.
 - [E65 Prompter](https://www.e65web.com.ng/work/e65-prompter/): A teleprompter that keeps your script close to your camera. Built and run by E65web Studio.
+- [E65 QR](https://www.e65web.com.ng/work/e65-qr/): A free QR code maker whose codes never expire. Built and run by E65web Studio.
 
 ## Guides
 - [What to ask before you pay for a website in Nigeria](https://www.e65web.com.ng/guides/before-you-pay-for-a-website/): Eight plain questions to ask any web designer in Nigeria before you pay, and what a good answer sounds like.
