@@ -12,7 +12,7 @@ d.addEventListener("click",function(e){if(e.target.closest(".menu a"))menu(false
 matchMedia("(min-width:1081px)").addEventListener("change",function(e){if(e.matches)menu(false)});
 // The badge turns as you scroll, and the opening film darkens to show the text
 var bd=$(".badge"),rl=$(".reel"),sy=$(".say"),q=false;
-function tick(){q=false;if(bd&&!rm)bd.style.setProperty("--spin",scrollY/9+"deg");if(rl){var r=rl.getBoundingClientRect(),p=-r.top/(r.height-innerHeight);sy.style.setProperty("--o",Math.min(1,Math.max(0,(p-.28)/.3)))}}
+var he=$(".hero");function tick(){q=false;if(bd&&he)bd.classList.toggle("off",scrollY<he.offsetHeight*.7);if(bd&&!rm)bd.style.setProperty("--spin",scrollY/9+"deg");if(rl){var r=rl.getBoundingClientRect(),p=-r.top/(r.height-innerHeight);sy.style.setProperty("--o",Math.min(1,Math.max(0,(p-.28)/.3)))}}
 addEventListener("scroll",function(){if(!q){q=true;requestAnimationFrame(tick)}},{passive:true});addEventListener("resize",tick);tick();
 // Quick cuts through the work. They only run while on screen, and can be paused.
 if(rl){var sl=all(".sl"),k=0,tm=0,pz=$(".pz"),off=rm,seen=false;
