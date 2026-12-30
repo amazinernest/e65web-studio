@@ -5,7 +5,7 @@ function all(q){return [].slice.call(d.querySelectorAll(q))}
 var old={services:"/services/",work:"/work/",about:"/about/",contact:"/contact/",omnicbt:"/work/omnicbt/",ballotly:"/work/",induc:"/work/induc-nigeria/",acourze:"/work/",websites:"/services/websites/",design:"/services/ui-ux-design/",mobile:"/services/mobile-apps/",marketing:"/services/seo/",social:"/services/",maintenance:"/services/maintenance/"};
 var hk=location.hash.slice(1);if(location.pathname=="/"&&old.hasOwnProperty(hk)){location.replace(old[hk]);return}
 var mb=$(".mb"),mn=$(".menu");
-function menu(o){mn.classList.toggle("on",o);mb.setAttribute("aria-expanded",o);mb.textContent=o?"Close":"Menu";H.classList.toggle("lock",o)}
+function menu(o){mn.classList.toggle("on",o);mb.setAttribute("aria-expanded",o);mb.setAttribute("aria-label",o?"Close menu":"Open menu");H.classList.toggle("lock",o)}
 mb.addEventListener("click",function(){menu(mb.getAttribute("aria-expanded")!="true")});
 d.addEventListener("keydown",function(e){if(e.key=="Escape"&&mn.classList.contains("on")){menu(false);mb.focus()}});
 d.addEventListener("click",function(e){if(e.target.closest(".menu a"))menu(false)});
