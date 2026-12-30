@@ -2,7 +2,7 @@
   "trailingSlash": true,
   "headers": [
     {
-      "source": "/assets/(fonts|work|covers|logos)/(.*)",
+      "source": "/assets/(fonts|work|covers|logos|hero)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
