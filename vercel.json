@@ -2,7 +2,7 @@
   "trailingSlash": true,
   "headers": [
     {
-      "source": "/assets/(fonts|work|art|covers|logos)/(.*)",
+      "source": "/assets/(fonts|work|covers|logos)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
@@ -47,6 +47,26 @@
       "source": "/work/ballotly",
       "destination": "/work/",
       "permanent": false
+    },
+    {
+      "source": "/services/social-media",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/services/social-media/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/services/marketing-seo",
+      "destination": "/services/seo/",
+      "permanent": true
+    },
+    {
+      "source": "/services/marketing-seo/",
+      "destination": "/services/seo/",
+      "permanent": true
     }
   ]
 }

@@ -1,19 +1,32 @@
 # E65web Studio
 
-> E65web Studio is a web design and software studio in Lagos, Nigeria, run by Dr. Ernest Okpako. It designs and builds websites, web platforms and mobile apps for businesses, schools and foundations in Nigeria and beyond.
+> E65web Studio is a web and UI/UX design studio in Lagos, Nigeria, run by Dr. Ernest Okpako. It designs and builds websites, online stores, web apps and mobile apps for businesses, schools and foundations in Nigeria and beyond.
 
 - Official website: https://www.e65web.com.ng/
 - WhatsApp and phone: +234 808 933 6259
 - Email: e65web@gmail.com
-- Prices: quoted in naira after a short brief
 
 ## Services
-- [Website and eCommerce Development](https://www.e65web.com.ng/services/websites/): Company sites, online stores and landing pages that load fast, work on phones and are easy to update.
-- [UI/UX Design](https://www.e65web.com.ng/services/ui-ux-design/): Screens planned around the people who use them, so every page and button makes sense the first time.
-- [Mobile Application Development](https://www.e65web.com.ng/services/mobile-apps/): Android and iPhone apps for businesses and schools, from the first sketch to the app store.
-- [Digital Marketing and SEO](https://www.e65web.com.ng/services/marketing-seo/): Search, content and paid campaigns that help the right people find you, with clear monthly numbers.
-- [Social Media Management](https://www.e65web.com.ng/services/social-media/): Planned posts, designed graphics and replies to your community, so your pages never go quiet.
-- [Website Maintenance and Support](https://www.e65web.com.ng/services/maintenance/): Updates, backups, security checks and small changes, so your site stays safe and current.
+- [Website Design and Development](https://www.e65web.com.ng/services/websites/): Company, school, church and foundation websites, designed from scratch and built to load on a weak network.
+- [Online Stores](https://www.e65web.com.ng/services/online-stores/): Shops that take payment by card or transfer, or straight into a WhatsApp chat.
+- [Web Apps and Platforms](https://www.e65web.com.ng/services/web-apps/): Portals, dashboards and software that runs in the browser. We run four of our own.
+- [Mobile App Development](https://www.e65web.com.ng/services/mobile-apps/): Android and iPhone apps for businesses, schools and churches, from first sketch to the app store.
+- [UI/UX Design](https://www.e65web.com.ng/services/ui-ux-design/): Screens for websites and apps that people understand the first time they see them.
+- [SEO for Websites](https://www.e65web.com.ng/services/seo/): Getting your website read, understood and shown by Google and AI search.
+- [Website Care](https://www.e65web.com.ng/services/maintenance/): Updates, backups, security and small changes, so your site stays healthy.
+
+## Prices
+Naira prices are for clients in Nigeria. Dollar prices are for clients elsewhere. A written quote confirms the final figure.
+- One Page Site: NGN 180,000 or USD 250
+- Business Website: NGN 400,000 or USD 650
+- Website and Dashboard: NGN 750,000 or USD 1,200
+- Online Store: from NGN 850,000 or USD 1,400
+- UI/UX Design: from NGN 300,000 or USD 500
+- Web App: from NGN 2,500,000 or USD 4,000
+- Mobile App: from NGN 3,500,000 or USD 5,500
+- Care Basic: NGN 35,000 or USD 45 per month
+- Care Plus: NGN 75,000 or USD 95 per month
+- SEO Tune Up: NGN 150,000 or USD 250
 
 ## Work
 - [Krosk Partners](https://www.e65web.com.ng/work/krosk-partners/): A trading desk website that lets clients check a level before they call.
@@ -27,13 +40,17 @@
 - [Lecture Register](https://www.e65web.com.ng/work/lecture-register/): Schedule a class, share a link and download the register. Built and run by E65web Studio.
 - [E65 Prompter](https://www.e65web.com.ng/work/e65-prompter/): A teleprompter that keeps your script close to your camera. Built and run by E65web Studio.
 - [E65 QR](https://www.e65web.com.ng/work/e65-qr/): A free QR code maker whose codes never expire. Built and run by E65web Studio.
+- [DAYFEM](https://www.e65web.com.ng/work/dayfem/): A calm website for a counselling practice, with booking in four short steps.
+- [Nuvia Haven](https://www.e65web.com.ng/work/nuvia-haven/): A charity in Ibadan caring for street connected children and older people.
+- [PoPAN](https://www.e65web.com.ng/work/popan/): The online home of the Positive Psychology Association of Nigeria.
 
 ## Guides
 - [What to ask before you pay for a website in Nigeria](https://www.e65web.com.ng/guides/before-you-pay-for-a-website/): Eight plain questions to ask any web designer in Nigeria before you pay, and what a good answer sounds like.
 - [How to run online exams when the network or power fails](https://www.e65web.com.ng/guides/online-exams-network-and-power/): What should happen to candidates when the network drops or the light goes during a computer based test, from the team behind OmniCBT.
 
 ## More
-- [About](https://www.e65web.com.ng/about/)
+- [Studio](https://www.e65web.com.ng/about/)
 - [Pricing](https://www.e65web.com.ng/pricing/)
+- [Terms and conditions](https://www.e65web.com.ng/terms/)
 - [Questions](https://www.e65web.com.ng/faq/)
 - [Contact](https://www.e65web.com.ng/contact/)

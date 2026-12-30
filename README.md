@@ -6,6 +6,10 @@ Website and case studies for E65web, a web and digital product studio in Nigeria
 
 ![E65web Studio](assets/og.jpg)
 
+## Build
+
+Pages are generated from `tools/content`. Prices live in `tools/content/pricing.mjs` and terms in `tools/content/terms.mjs`. Run `node tools/build.mjs` after a change.
+
 ## Selected work
 
 | [<img src="assets/work/krosk-1-sm.webp" alt="Krosk Partners" width="400">](https://www.e65web.com.ng/work/krosk-partners/)<br>**Krosk Partners** | [<img src="assets/work/nwiu-1-sm.webp" alt="No Woman Is Ugly" width="400">](https://www.e65web.com.ng/work/no-woman-is-ugly/)<br>**No Woman Is Ugly** |

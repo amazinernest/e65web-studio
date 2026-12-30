@@ -2,54 +2,199 @@
  {
   "id": "websites",
   "slug": "websites",
-  "name": "Website and eCommerce Development",
-  "h": "Websites designed to move your business forward.",
-  "d": "Your website is often the first impression people have of your business. We design, build, and maintain professional websites, from corporate sites and WordPress platforms to full ecommerce stores, all responsive, fast, and built to grow with you.",
+  "name": "Website Design and Development",
+  "short": "Websites",
+  "line": "Company, school, church and foundation websites, designed from scratch and built to load on a weak network.",
+  "h": "A website your customers can use without calling you.",
+  "d": "We design and build websites for businesses, schools, churches and foundations. New ones, and old ones that need rescuing. Yours is drawn for you, works on every phone, and comes with a lesson on how to run it.",
   "c": [
-   "Corporate websites",
-   "Business websites",
-   "Institutional websites",
-   "eCommerce and online stores",
-   "WordPress development",
-   "WooCommerce and Shopify",
+   "Company websites",
+   "School and church websites",
+   "Foundation and NGO websites",
    "Landing pages",
    "Portfolio websites",
-   "Custom development",
    "Website redesign",
-   "Plugin and theme customisation",
-   "Payment gateway integration",
-   "Membership websites",
-   "Learning management systems",
-   "Integrations",
-   "Performance optimisation",
-   "SEO foundations"
+   "WordPress development",
+   "Private dashboards",
+   "Booking and enquiry forms",
+   "News and events pages",
+   "Moving from an old host"
   ],
-  "why": "Your website is the centre of your digital presence. It is where customers check your credibility, learn about your services, and decide whether to get in touch. A poorly designed or outdated website costs you business every day, while a well built one works for you around the clock.",
-  "ap": "We start by understanding your business, your customers, and your goals. From there we plan the structure, design the interface, build the site on the right platform, whether custom code, WordPress, or an ecommerce engine, and launch it ready for traffic.",
+  "why": "People check you online before they call. If the site is slow, confusing or five years out of date, they quietly move on, and you never find out they came.",
+  "ap": "We ask who will visit and what they want to do. Then we agree the pages, design them around your logo, photographs and words, build them, and test them on real phones before anything goes live.",
   "inc": [
    [
-    "Custom and responsive design",
-    "Every site is designed from scratch to match your brand and look great on any screen size."
+    "Design made for you",
+    "Drawn around your brand. You see it and comment on it before we build."
    ],
    [
-    "WordPress and CMS development",
-    "Content management systems that let you update pages, posts, and products without a developer."
+    "Works on every phone",
+    "Tested on small screens and slow networks first, then on computers."
    ],
    [
-    "eCommerce and online stores",
-    "WooCommerce, Shopify, and custom store builds with payment gateways, product catalogues, and order management."
+    "A way to update it",
+    "WordPress or a private dashboard, so you can change text, pictures and news yourself."
    ],
    [
-    "Performance and SEO foundations",
-    "Fast loading times, clean code, and search engine ready structure from day one."
+    "Forms and WhatsApp",
+    "Enquiries reach your inbox or your phone, and we test that they arrive."
    ],
    [
-    "Integrations",
-    "Payment processors, booking systems, CRMs, email platforms, and third party tools connected to your site."
+    "Found on Google",
+    "Page titles, descriptions, a sitemap and clean code from day one."
    ],
    [
-    "Ongoing support",
-    "We do not disappear after launch. Hosting advice, updates, and technical support are part of the service."
+    "Handover lesson",
+    "We show you how to run it, and hand over every login."
+   ]
+  ]
+ },
+ {
+  "id": "stores",
+  "slug": "online-stores",
+  "name": "Online Stores",
+  "short": "Online Stores",
+  "line": "Shops that take payment by card or transfer, or straight into a WhatsApp chat.",
+  "h": "Sell while the shop is closed.",
+  "d": "We build online shops for people who sell real things in Nigeria. Customers can pay by card or transfer, or send the order to your WhatsApp, and you can add products from your phone.",
+  "c": [
+   "Full online shops",
+   "WhatsApp ordering",
+   "WooCommerce",
+   "Shopify",
+   "Card and transfer payments",
+   "Delivery fees by location",
+   "Product filters",
+   "Order emails",
+   "Discount codes",
+   "Stock tracking"
+  ],
+  "why": "Selling only through direct messages means typing the same price fifty times a day. A shop answers the price, the size and the delivery fee for you, and keeps a record of every order.",
+  "ap": "We start with how you sell today: how people order, how they pay, who delivers. Then we build the shop around that, load your first products, and place test orders with you before you open.",
+  "inc": [
+   [
+    "Product pages",
+    "Photographs, sizes, colours, prices and stock, laid out so people can decide."
+   ],
+   [
+    "Payments",
+    "Card and transfer through a provider such as Paystack or Flutterwave, paid into your own account."
+   ],
+   [
+    "WhatsApp orders",
+    "For customers who would rather chat, the order arrives with every detail filled in."
+   ],
+   [
+    "Delivery fees",
+    "Charges by city or area, shown before the customer pays."
+   ],
+   [
+    "Order emails",
+    "You and the customer both get a record."
+   ],
+   [
+    "Your first products",
+    "We load the first set with you, then show you how to add more."
+   ]
+  ]
+ },
+ {
+  "id": "apps",
+  "slug": "web-apps",
+  "name": "Web Apps and Platforms",
+  "short": "Web Apps",
+  "line": "Portals, dashboards and software that runs in the browser. We run four of our own.",
+  "h": "Software people log in to.",
+  "d": "When you need more than pages, we build web apps: portals, dashboards, booking systems and online tools that people sign in to. They open in any browser, on a phone or a computer, with nothing to install.",
+  "c": [
+   "Student and staff portals",
+   "Exam and assessment systems",
+   "Attendance systems",
+   "Booking systems",
+   "Admin dashboards",
+   "Membership platforms",
+   "Internal tools",
+   "Payments and receipts",
+   "Reports and downloads",
+   "Progressive web apps"
+  ],
+  "why": "Paper registers get lost and spreadsheets get emailed around until nobody knows which one is right. One system, with the right person seeing the right thing, ends that.",
+  "ap": "We sit with the people who will use it, map what they do in a day, and design the screens first. You click through a working model before we write the real thing, so changes are cheap when they matter.",
+  "inc": [
+   [
+    "Planning",
+    "Who uses it, what each person can see, and what happens when something goes wrong."
+   ],
+   [
+    "Screen design",
+    "Every screen drawn and clickable before we build."
+   ],
+   [
+    "Accounts and roles",
+    "Sign in, passwords, and different access for staff, members and administrators."
+   ],
+   [
+    "Database and backups",
+    "Your records stored safely, with copies kept."
+   ],
+   [
+    "Testing",
+    "On real phones, with a poor connection, by people who have not seen it before."
+   ],
+   [
+    "Training and support",
+    "We train your team and stay close after launch."
+   ]
+  ]
+ },
+ {
+  "id": "mobile",
+  "slug": "mobile-apps",
+  "name": "Mobile App Development",
+  "short": "Mobile Apps",
+  "line": "Android and iPhone apps for businesses, schools and churches, from first sketch to the app store.",
+  "h": "An app people keep after the first week.",
+  "d": "We design and build mobile apps for Android and iPhone. We plan it with you, draw every screen, build it, test it on real phones and help you put it on Google Play and the App Store.",
+  "c": [
+   "Android apps",
+   "iPhone apps",
+   "One app for both",
+   "Business apps",
+   "School and learning apps",
+   "Church and community apps",
+   "Booking and ordering apps",
+   "Payments",
+   "Push notifications",
+   "Offline use",
+   "App store listing",
+   "Updates after launch"
+  ],
+  "why": "An app earns its place when people need you often, need to work without a network, or need to be reminded. If a good website would serve you better and cost you less, we will tell you before you spend anything.",
+  "ap": "We start with the one thing people will open the app to do. We draw the screens, give you a clickable model to try on your own phone, then build. For most projects we write one app that runs on both Android and iPhone, so you do not pay twice.",
+  "inc": [
+   [
+    "Planning",
+    "Who will use it, what they will do most, and what can wait for version two."
+   ],
+   [
+    "Screen design",
+    "Every screen drawn for a thumb, and clickable before we build."
+   ],
+   [
+    "Android and iPhone",
+    "Usually one app for both, so you do not pay for two."
+   ],
+   [
+    "Works on a poor network",
+    "We plan what the app should do when the connection drops."
+   ],
+   [
+    "App store launch",
+    "We prepare the listing and submit it with you. Google and Apple make the final decision."
+   ],
+   [
+    "Updates after launch",
+    "Phones change every year. We quote app updates separately, once we know the app."
    ]
   ]
  },
@@ -57,237 +202,146 @@
   "id": "design",
   "slug": "ui-ux-design",
   "name": "UI/UX Design",
-  "h": "Digital experiences that make sense to people.",
-  "d": "Great design is more than appearance. It is about understanding how people interact with digital products and making those interactions intuitive, useful, and enjoyable. We design interfaces that balance visual quality with functionality.",
+  "short": "UI/UX Design",
+  "line": "Screens for websites and apps that people understand the first time they see them.",
+  "h": "If people need a manual, the design is not finished.",
+  "d": "We design the screens of websites and apps: what goes where, what each button says, and what happens next. You get a clickable model to test, and files your developers can build from.",
   "c": [
-   "User interface design",
-   "User experience design",
    "Website interface design",
-   "Mobile interface design",
+   "Mobile app interface design",
+   "Dashboard design",
    "User research",
-   "Wireframing",
-   "Interactive prototyping",
+   "Wireframes",
+   "Clickable prototypes",
    "Design systems",
-   "Usability improvements",
-   "Product interface redesign"
+   "Usability review",
+   "Redesign of an existing product",
+   "Developer handover"
   ],
-  "why": "A product can have powerful features and still fail because people cannot figure out how to use it. Good design removes confusion, reduces support requests, and makes people want to come back. It is the difference between software people tolerate and software people recommend.",
-  "ap": "We research your users, map their tasks, sketch solutions on paper, and build interactive prototypes you can test before a single line of code is written. Every decision is tested against real user needs.",
+  "why": "Good software fails when people cannot find the button. Clear screens mean fewer support calls, fewer abandoned forms and more people who come back.",
+  "ap": "Our founder lectures in educational psychology, so we begin with how people read, decide and learn. We talk to users, sketch, build a clickable model, watch someone try it, and fix what confused them.",
   "inc": [
    [
     "User research",
-    "Interviews, surveys, and observation to understand what your users actually need."
+    "Short conversations with the people who will use it."
    ],
    [
-    "Wireframing",
-    "Low fidelity layouts that define structure and flow before visual design begins."
+    "Wireframes",
+    "Plain layouts that settle the structure before colour and pictures."
    ],
    [
-    "Interactive prototyping",
-    "Clickable prototypes you can share with stakeholders and test with real users."
+    "Clickable prototype",
+    "A model you can tap through on your phone and share with your team."
    ],
    [
     "Visual design",
-    "Pixel perfect interfaces with consistent colour, typography, spacing, and brand identity."
+    "Finished screens, with type, colour and icons that belong to your brand."
    ],
    [
-    "Design systems",
-    "Reusable component libraries that keep your product consistent as it grows."
+    "Design system",
+    "Buttons, forms and rules your developers can reuse."
    ],
    [
     "Usability review",
-    "Expert evaluation of your existing product with clear, prioritised recommendations."
+    "For a product you already have: what is confusing people, and what to fix first."
    ]
   ]
  },
  {
-  "id": "mobile",
-  "slug": "mobile-apps",
-  "name": "Mobile Application Development",
-  "h": "Ideas deserve more than a screen.",
-  "d": "We help businesses transform ideas into practical mobile applications designed around real user needs. From business applications to educational platforms, we develop mobile experiences that make services more accessible and convenient.",
+  "id": "seo",
+  "slug": "seo",
+  "name": "SEO for Websites",
+  "short": "SEO",
+  "line": "Getting your website read, understood and shown by Google and AI search.",
+  "h": "No use having a shop on a road nobody can find.",
+  "d": "We work on the website itself so that search engines can read it: the speed, the structure, the wording and your place on Google Maps. We do not run adverts or manage social media pages.",
   "c": [
-   "Android applications",
-   "iOS applications",
-   "Cross platform applications",
-   "Business applications",
-   "Educational applications",
-   "Custom mobile solutions",
-   "Application integrations",
-   "Maintenance and updates"
-  ],
-  "why": "People spend more time on their phones than on any other device. A mobile app puts your business in their pocket, available instantly, even offline. Whether it is a customer facing tool or an internal system, the right app saves time, reduces friction, and opens new channels.",
-  "ap": "We scope the idea with you, design the experience for small screens first, build on the right platform for your budget and audience, and test thoroughly before release.",
-  "inc": [
-   [
-    "Android and iOS development",
-    "Native and cross platform apps for both major platforms."
-   ],
-   [
-    "Business applications",
-    "Internal tools, dashboards, field apps, and workflow automation."
-   ],
-   [
-    "Educational applications",
-    "Learning platforms, assessment tools, and student engagement apps."
-   ],
-   [
-    "Integrations",
-    "Payments, maps, push notifications, SMS, social login, and connections to your existing systems."
-   ],
-   [
-    "App store launch",
-    "We handle the submission process, store listing, and approval for Google Play and the App Store."
-   ],
-   [
-    "Maintenance and updates",
-    "Bug fixes, OS compatibility updates, and feature improvements after launch."
-   ]
-  ]
- },
- {
-  "id": "marketing",
-  "slug": "marketing-seo",
-  "name": "Digital Marketing and SEO",
-  "h": "Reach the right audience and grow your business.",
-  "d": "We plan and run digital marketing campaigns that bring measurable results. From SEO and paid advertising to content creation and email marketing, we help you get found, attract leads, and convert customers.",
-  "c": [
-   "SEO audits and strategy",
+   "Website audit",
    "Keyword research",
-   "On page and technical SEO",
-   "Local SEO and Google Business Profile",
-   "Google Ads management",
-   "Social media advertising",
-   "Email marketing and automation",
-   "Content strategy and copywriting",
-   "Blog writing and SEO content",
-   "Campaign analytics and reporting",
-   "Conversion rate optimisation",
-   "Remarketing and retargeting",
-   "Landing page campaigns",
-   "Lead generation",
-   "Link building"
+   "Page titles and descriptions",
+   "Site speed",
+   "Google Business Profile",
+   "Google Search Console",
+   "Structured data",
+   "Sitemap and indexing",
+   "AI search readiness",
+   "Fixing broken links"
   ],
-  "why": "Building a great website is only half the job. If your ideal customers cannot find you when they search, or your campaigns are not reaching the right people, you are leaving money on the table. Digital marketing and SEO bring the right visitors to your door.",
-  "ap": "We audit your current position, research your market and competitors, then build a strategy that combines search visibility, paid advertising, and content to drive measurable results month after month.",
+  "why": "Many good Nigerian businesses are invisible on Google because the site was never set up to be read. Most of that is repair work, and it can be fixed.",
+  "ap": "We check what Google can and cannot see today, list what is wrong in order of importance, fix it, and show you the before and after in Google Search Console.",
   "inc": [
    [
-    "SEO audits and strategy",
-    "A full technical and content audit of your site with a clear action plan to improve rankings."
+    "Full audit",
+    "What is broken, what is missing, and what to do first."
    ],
    [
-    "On page and technical SEO",
-    "Optimised titles, meta descriptions, headings, site speed, mobile friendliness, and structured data."
+    "Page by page fixes",
+    "Titles, headings, descriptions and wording that match what people search for."
    ],
    [
-    "Local SEO",
-    "Google Business Profile setup and optimisation so local customers find you first."
+    "Speed",
+    "Lighter pictures and cleaner code, so pages open quickly."
    ],
    [
-    "Google and social advertising",
-    "Targeted paid campaigns on Google, Facebook, Instagram, and LinkedIn to generate leads and sales."
+    "Google Maps",
+    "Your Business Profile set up, so people nearby can find you."
    ],
    [
-    "Content writing and blogs",
-    "SEO optimised articles, landing page copy, product descriptions, and email campaigns."
+    "AI search",
+    "Pages arranged so assistants can read them and name you correctly."
    ],
    [
-    "Analytics and reporting",
-    "Monthly reports showing traffic, rankings, leads, and return on investment."
+    "Honest reporting",
+    "What moved and what did not. Nobody can promise you first place on Google, and we will not."
    ]
   ]
  },
  {
-  "id": "social",
-  "slug": "social-media",
-  "name": "Social Media Management",
-  "h": "Build a brand people recognise and remember.",
-  "d": "A consistent digital presence goes beyond having a website. We help brands communicate effectively, create meaningful content, and maintain a recognisable presence across social media platforms.",
-  "c": [
-   "Social media strategy",
-   "Content planning",
-   "Account management",
-   "Creative content design",
-   "Brand communication",
-   "Copywriting",
-   "Content calendars",
-   "Audience engagement",
-   "Social media optimisation",
-   "Performance reporting"
-  ],
-  "why": "Social media is where your customers spend their time. A consistent, well managed presence builds recognition, trust, and a direct line to your audience. Without it, you are invisible in the spaces where buying decisions are influenced every day.",
-  "ap": "We learn your brand voice, plan a content calendar, create the posts, manage your accounts, and report on what is working so every month is better than the last.",
-  "inc": [
-   [
-    "Social media strategy",
-    "A documented plan covering platforms, audience, posting frequency, tone, and goals."
-   ],
-   [
-    "Content creation",
-    "Graphic posts, carousels, short videos, stories, and captions tailored to each platform."
-   ],
-   [
-    "Account management",
-    "Daily monitoring, community replies, and engagement with your audience."
-   ],
-   [
-    "Content calendars",
-    "Planned and scheduled content so your accounts are never empty."
-   ],
-   [
-    "Paid social support",
-    "Boosted posts and targeted ad campaigns to extend your reach."
-   ],
-   [
-    "Performance reporting",
-    "Monthly analytics showing growth, engagement, reach, and recommendations."
-   ]
-  ]
- },
- {
-  "id": "maintenance",
+  "id": "care",
   "slug": "maintenance",
-  "name": "Website Maintenance and Support",
-  "h": "Keep your website secure, fast, and up to date.",
-  "d": "A website needs regular care to perform well. We provide ongoing maintenance, security monitoring, updates, and technical support so you can focus on running your business while we keep your digital presence in top shape.",
+  "name": "Website Care",
+  "short": "Website Care",
+  "line": "Updates, backups, security and small changes, so your site stays healthy.",
+  "h": "Somebody has to look after it.",
+  "d": "We look after websites every month: updates, backups, security checks and the small changes you keep meaning to make. It does not matter who built the site.",
   "c": [
-   "Regular updates and patches",
-   "Security monitoring",
+   "Updates",
+   "Backups",
+   "Security checks",
    "Malware removal",
-   "Performance optimisation",
-   "Uptime monitoring",
-   "Content updates",
-   "Backup management",
-   "SSL certificate management",
+   "Speed checks",
+   "Uptime checks",
+   "Text and picture changes",
+   "SSL certificates",
    "Bug fixes",
-   "Monthly reporting"
+   "Monthly report"
   ],
-  "why": "A website that is not maintained becomes a liability. Outdated plugins create security holes, slow pages drive visitors away, and broken features damage your credibility. Regular maintenance protects your investment and keeps your site working as hard as you do.",
-  "ap": "We set up monitoring, schedule regular updates, run security scans, and keep backups so that problems are caught early and fixed fast, often before you even notice them.",
+  "why": "A website left alone gets slow, then broken, then hacked. Fixing a hacked site is usually harder, and dearer, than looking after a healthy one.",
+  "ap": "We check the site from top to bottom, take a full copy, fix what is urgent, then work to a monthly list. You send changes on WhatsApp and get a short report at the end of the month.",
   "inc": [
    [
-    "Updates and patches",
-    "WordPress core, plugin, theme, and framework updates applied and tested regularly."
+    "Updates",
+    "Software, themes and plugins kept current and tested."
    ],
    [
-    "Security monitoring",
-    "Firewalls, malware scans, and vulnerability checks to keep your site safe."
+    "Backups",
+    "Copies kept away from your hosting, so the site can be brought back."
    ],
    [
-    "Performance optimisation",
-    "Speed audits, image compression, caching, and database cleanup for fast load times."
+    "Security",
+    "Regular scans, and a clean up if something gets in."
    ],
    [
-    "Backup management",
-    "Automated backups stored securely so your site can be restored at any time."
+    "Small changes",
+    "New prices, new pictures, a new notice. Send it on WhatsApp."
    ],
    [
-    "Content updates",
-    "Text changes, image swaps, new pages, and minor layout adjustments."
+    "Watching",
+    "We check that the site is up, so you do not hear it from a customer."
    ],
    [
-    "Monthly reporting",
-    "A clear summary of what was done, uptime stats, and any recommendations."
+    "Monthly report",
+    "One page, in plain words, on what we did."
    ]
   ]
  }

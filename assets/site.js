@@ -1,33 +1,33 @@
 (function(){
-var d=document,$=function(s){return d.querySelector(s)},rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
-// Links from the previous version of the site used addresses such as /#services
-var old={services:"/services/",work:"/work/",about:"/about/",contact:"/contact/",omnicbt:"/work/omnicbt/",ballotly:"/work/",induc:"/work/induc-nigeria/",acourze:"/work/",websites:"/services/websites/",design:"/services/ui-ux-design/",mobile:"/services/mobile-apps/",marketing:"/services/marketing-seo/",social:"/services/social-media/",maintenance:"/services/maintenance/"};
-var hk=location.hash.slice(1);if(location.pathname=="/"&&old.hasOwnProperty(hk)){location.replace(old[hk]);return}
-var h=$(".head"),mb=$(".mb"),mn=$(".menu"),wa=$(".wa"),hm=$(".hero"),ft=$(".foot");
+var d=document,$=function(s){return d.querySelector(s)},rm=matchMedia("(prefers-reduced-motion:reduce)").matches,H=d.documentElement;
 function all(q){return [].slice.call(d.querySelectorAll(q))}
-function menu(o){mn.classList.toggle("on",o);mb.setAttribute("aria-expanded",o);mb.setAttribute("aria-label",o?"Close menu":"Open menu");d.documentElement.classList.toggle("lock",o)}
+// Links from older versions of the site used addresses such as /#services
+var old={services:"/services/",work:"/work/",about:"/about/",contact:"/contact/",omnicbt:"/work/omnicbt/",ballotly:"/work/",induc:"/work/induc-nigeria/",acourze:"/work/",websites:"/services/websites/",design:"/services/ui-ux-design/",mobile:"/services/mobile-apps/",marketing:"/services/seo/",social:"/services/",maintenance:"/services/maintenance/"};
+var hk=location.hash.slice(1);if(location.pathname=="/"&&old.hasOwnProperty(hk)){location.replace(old[hk]);return}
+var mb=$(".mb"),mn=$(".menu");
+function menu(o){mn.classList.toggle("on",o);mb.setAttribute("aria-expanded",o);mb.textContent=o?"Close":"Menu";H.classList.toggle("lock",o)}
 mb.addEventListener("click",function(){menu(mb.getAttribute("aria-expanded")!="true")});
 d.addEventListener("keydown",function(e){if(e.key=="Escape"&&mn.classList.contains("on")){menu(false);mb.focus()}});
 d.addEventListener("click",function(e){if(e.target.closest(".menu a"))menu(false)});
-matchMedia("(min-width:1121px)").addEventListener("change",function(e){if(e.matches)menu(false)});
-var q=false;function tick(){q=false;h.classList.toggle("on",scrollY>20);wa.classList.toggle("off",hm&&scrollY<innerHeight*.7||ft.getBoundingClientRect().top<innerHeight-60)}
+matchMedia("(min-width:1081px)").addEventListener("change",function(e){if(e.matches)menu(false)});
+// The badge turns as you scroll, and the opening film darkens to show the text
+var bd=$(".badge"),rl=$(".reel"),sy=$(".say"),q=false;
+function tick(){q=false;if(bd&&!rm)bd.style.setProperty("--spin",scrollY/9+"deg");if(rl){var r=rl.getBoundingClientRect(),p=-r.top/(r.height-innerHeight);sy.style.setProperty("--o",Math.min(1,Math.max(0,(p-.28)/.3)))}}
 addEventListener("scroll",function(){if(!q){q=true;requestAnimationFrame(tick)}},{passive:true});addEventListener("resize",tick);tick();
-// The floating tiles drift a little with the pointer
-if(hm&&!rm&&matchMedia("(hover:hover)").matches){var ts=all(".hero .ti");hm.addEventListener("pointermove",function(e){var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;ts.forEach(function(t,i){var k=[26,-20,-30,24][i];t.style.setProperty("--x",x*k+"px");t.style.setProperty("--y",y*k+"px")})})}
-// Selected work: the picture follows the name you point at
-var sw=all(".show li");sw.forEach(function(l){function on(){sw.forEach(function(x){x.classList.toggle("on",x==l)})}l.addEventListener("pointerenter",on);l.addEventListener("focusin",on)});
-// Steps: the line fills as you read down
-var tl=$(".tlm ol");if(tl){var tls=all(".tlm li"),line=function(){var r=tl.getBoundingClientRect(),m=innerHeight*.62;tl.style.setProperty("--p",Math.min(1,Math.max(0,(m-r.top)/(r.height-120))));tls.forEach(function(l){l.classList.toggle("on",l.getBoundingClientRect().top<m)})};addEventListener("scroll",function(){requestAnimationFrame(line)},{passive:true});addEventListener("resize",line);line()}
-// Service finder
-var pb=all(".pick button");pb.forEach(function(b){b.addEventListener("click",function(){pb.forEach(function(x){x.setAttribute("aria-pressed",x==b)});all(".pick a").forEach(function(a){a.hidden=a.id!="pk-"+b.dataset.s})})});
+// Quick cuts through the work. They only run while on screen, and can be paused.
+if(rl){var sl=all(".sl"),k=0,tm=0,pz=$(".pz"),off=rm,seen=false;
+var cut=function(){var n=(k+1)%sl.length,im=sl[n].querySelector("img");if(!im.complete){im.loading="eager";return}sl[k].classList.remove("on");k=n;sl[k].classList.add("on");var z=sl[(k+1)%sl.length];[].forEach.call(z.querySelectorAll("img"),function(i){i.loading="eager"})};
+var run=function(){clearInterval(tm);if(!off&&seen)tm=setInterval(cut,1150);pz.textContent=off?"Play":"Pause";pz.setAttribute("aria-pressed",off)};
+pz.addEventListener("click",function(){off=!off;run()});new IntersectionObserver(function(e){seen=e[0].isIntersecting;run()}).observe(rl)}
+// Sections rise into place the first time they are seen
+if(!rm&&"IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});all(".card,.hd,.plan,.prod,.svl a,.inc li,.stp li,.pic,.fg").forEach(function(x){if(x.getBoundingClientRect().top>innerHeight){x.classList.add("rv");io.observe(x)}})}
+// Naira or dollars
+var cb=all(".cur button");function cur(c,sv){H.classList.toggle("dollar",c=="usd");cb.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.c==c)});if(sv)try{localStorage.setItem("e65cur",c)}catch(e){}}
+cb.forEach(function(b){b.addEventListener("click",function(){cur(b.dataset.c,1)})});cur(H.classList.contains("dollar")?"usd":"ngn");
 // Project filter
-var fb=all(".flt button"),pj=all("#pj .pc");function flt(f){var n=0;pj.forEach(function(p){var s=f=="all"||p.dataset.c==f;p.hidden=!s;if(s)n++});fb.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.f==f)});$("#pj").classList.toggle("all",f=="all");return n}
-fb.forEach(function(b){b.addEventListener("click",function(){var n=flt(b.dataset.f);$("#fs").textContent=n+" projects shown"})});
-// What the quote covers
-var sg=all(".seg button");sg.forEach(function(b,i){b.addEventListener("click",function(){sg.forEach(function(x){x.setAttribute("aria-pressed",x==b)});all(".pl .ex").forEach(function(x){x.hidden=!i})})});
+var fb=all(".flt button"),pj=all("#pj .card");fb.forEach(function(b){b.addEventListener("click",function(){var n=0,f=b.dataset.f;pj.forEach(function(p){p.hidden=!(f=="all"||p.dataset.c==f);p.classList.add("in");if(!p.hidden)n++});fb.forEach(function(x){x.setAttribute("aria-pressed",x==b)});$("#fs").textContent=n+" projects shown"})});
 // Contact page: choose the full brief or a quick message
 var tb=all(".tabs button");tb.forEach(function(b,i){b.addEventListener("click",function(){tb.forEach(function(x){var s=x==b;x.setAttribute("aria-selected",s);x.tabIndex=s?0:-1;d.getElementById(x.getAttribute("aria-controls")).hidden=!s});$(".steps").classList.toggle("dim",i==1)});b.addEventListener("keydown",function(e){if(/Arrow(Left|Right)/.test(e.key)){var o=tb[1-i];o.click();o.focus()}})});
-var jn=$("#join");if(jn)jn.addEventListener("submit",function(e){e.preventDefault();var v=$("#je").value.trim();try{if(/^\S+@\S+\.\S+$/.test(v))sessionStorage.setItem("e65email",v)}catch(x){}location.href="/contact/"});
 // Short message form
 var f=$("#quick");if(f)f.addEventListener("submit",function(e){e.preventDefault();var v={},st=f.querySelector(".stat"),b=f.querySelector("button");["name","email","service","org","message"].forEach(function(n){v[n]=f.elements[n].value.trim()});
 function bad(n,t){["name","email","message"].forEach(function(k){f.elements[k].removeAttribute("aria-invalid")});st.textContent=t;if(n){f.elements[n].setAttribute("aria-invalid","true");f.elements[n].focus()}}
