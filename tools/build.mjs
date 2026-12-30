@@ -85,7 +85,7 @@ ${cta?`<section class="cta"><div class="wrap"><h2 class="h1">${cta===1?'Oya, let
 </html>
 `.replace(/\n\n+/g,'\n');
  if(!no)stamp(u,b+t+d);
- const f=no?'404.html':path.join(u.slice(1),'index.html');fs.mkdirSync(path.dirname(path.join(root,f)),{recursive:true});fs.writeFileSync(path.join(root,f),html.replace(/\/assets\/(?:covers|work|logos|hero)\/[\w-]+\.webp/g,m=>`${m}?v=${ver(m.slice(1))}`))}
+ const f=no?'404.html':path.join(u.slice(1),'index.html');fs.mkdirSync(path.dirname(path.join(root,f)),{recursive:true});fs.writeFileSync(path.join(root,f),html.replace(/\/assets\/(?:covers|work|logos)\/[\w-]+\.webp/g,m=>`${m}?v=${ver(m.slice(1))}`))}
 
 // Shared sections
 const card=(p,h='h3',e=0)=>`<a class="card" href="${pu(p)}" data-c="${CAT[p.id]}"><span class="im">${cov(p,{a:'',e})}</span><span class="nm">${p.name}</span><${h}>${HL[p.id]}</${h}></a>`;
@@ -95,14 +95,12 @@ const crumb=(a,l,c)=>`<nav class="bc" aria-label="Breadcrumb"><a href="${a}">${l
 const LOGOS=P.map(p=>LG[p.id]?`<li class="l-${p.id}"><img src="/assets/logos/${p.id}.webp" alt="${p.name}" width="${LG[p.id][0]}" height="${LG[p.id][1]}" loading="lazy">${p.id=='omaaf'?'<span aria-hidden="true">OMA Adolescent<br>Foundation</span>':''}</li>`:`<li><b>${p.name}</b></li>`).join('');
 const next=(p,t='Next project')=>`<section class="nxp" style="--t:${TN[p.id]}"><a class="wrap" href="${pu(p)}"><span><small>${t}</small><b class="h2">${HL[p.id]}</b><em class="btn ink">${p.name} ${GO}</em></span>${cov(p,{a:'',s:'(max-width:900px) 92vw, 50vw'})}</a></section>`;
 const svcs=S.map(s=>`<a class="row" href="${su(s)}">${s.short}${GO}</a>`).join('');
-// Phones on the turning wheel at the top of the home page
-const WHEEL=['induc','ijf','dayfem','krosk','nwiu','nuvia','omaaf','vrosk','popan'];
-const REEL=['krosk','omnicbt','nwiu','nuvia','lecture','omaaf','dayfem','vrosk'];
+// Letters of the first line stand alone so each one can jump
+const ltr=w=>`<span class="wd">${[...w].map(c=>`<b>${c}</b>`).join('')}</span>`;
 
 // Home
 page('/',{t:'E65web Studio | Website, app and UI/UX design, worldwide',d:'E65web Studio designs and builds websites, online stores and apps for businesses, schools and foundations around the world, with prices on the page.',
-b:`<section class="hero"><div class="ht"><h1>The website <br>your competitors <br>wish they had.</h1><p class="ld">We design and build websites, online stores and apps for businesses, schools and foundations around the world. ${N} are live right now. Open any of them.</p><p class="bs">${btn('/contact/','Get yours','ink')}${btn('/work/','See our work')}</p></div><div class="wheel" aria-hidden="true"><div>${[0,1].map(k=>WHEEL.map((id,i)=>`<span style="--a:${(k*9+i)*10-40}deg"><i><img src="/assets/hero/${id}.webp" alt="" width="520" height="${dim(`assets/hero/${id}.webp`)[1]}"${k||i>6?' loading="lazy"':''} decoding="async"></i></span>`).join('')).join('')}</div></div></section>
-<section class="reel" aria-label="Our work, in quick cuts"><div class="rs">${REEL.map((id,i)=>{const p=by(id);return `<div class="sl${i?'':' on'}" style="--t:${TN[id]}"><div class="scr">${img(id,1,'',{eager:i<1,sizes:'(max-width:760px) 150vw, 80vw'})}</div><img class="ph" src="/assets/work/${id}-m.webp" alt="" width="680" height="800"${i?' loading="lazy"':''}></div>`}).join('')}<div class="say"><p>E65web is a web, app and UI/UX design studio. We make <a href="/services/websites/">websites</a>, <a href="/services/online-stores/">online stores</a>, <a href="/services/web-apps/">web apps</a> and <a href="/services/mobile-apps/">mobile apps</a> for businesses, schools and foundations around the world. You talk to the person doing the work.</p></div><button class="pz" type="button" aria-pressed="false">Pause</button></div></section>
+b:`<section class="hero"><h1 aria-label="The website your competitors wish they had."><span class="l road">${ltr('The')} <i class="ill van">${A.danfo}</i> ${ltr('website')}</span><span class="l"><span>your <i class="ill t">${A.tortoise}</i></span> <span>competitors</span></span><span class="l">wish they had.</span></h1><p class="ld">Websites, online stores and apps for clients around the world.</p><p class="bs">${btn('/contact/','Get yours','ink')}</p></section>
 <section class="sec k"><div class="wrap"><div class="hd"><h2 class="h2">Recent work</h2>${btn('/work/',`All ${N} projects`)}</div><div class="g2">${['krosk','nwiu','dayfem','omnicbt','eden','nuvia'].map(i=>card(by(i))).join('')}</div></div></section>
 <section class="sec k ln"><div class="wrap two"><div><h2 class="h2">Services</h2><p class="ld">If it opens in a browser or sits on a phone, we can design it and build it.</p></div><div class="rows">${svcs}</div></div></section>
 <section class="sec"><div class="wrap two mid"><div class="pic">${A.agama}</div><div><h2 class="h2">Small studio. <br>We finish what we start.</h2><p class="ld">${N} projects live, and four of them are products we own and run ourselves. The agama nods because every one is open for you to visit today.</p><p class="bs">${btn('/about/','Meet the studio')}</p></div></div><div class="wrap"><ul class="lgs">${LOGOS}</ul></div></section>
