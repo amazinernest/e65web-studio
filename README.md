@@ -18,7 +18,7 @@ Pages are generated from `tools/content`. Prices live in `tools/content/pricing.
 | [<img src="assets/work/ijf-1-sm.webp" alt="IJF Foundation" width="400">](https://www.e65web.com.ng/work/ijf-foundation/)<br>**IJF Foundation** | [<img src="assets/work/induc-1-sm.webp" alt="Induc Nigeria" width="400">](https://www.e65web.com.ng/work/induc-nigeria/)<br>**Induc Nigeria** |
 | [<img src="assets/work/omaaf-1-sm.webp" alt="OMA Adolescent Foundation" width="400">](https://www.e65web.com.ng/work/oma-adolescent-foundation/)<br>**OMA Adolescent Foundation** | [<img src="assets/work/lecture-1-sm.webp" alt="Lecture Register" width="400">](https://www.e65web.com.ng/work/lecture-register/)<br>**Lecture Register** |
 | [<img src="assets/work/eden-1-sm.webp" alt="Eden Fashion Treasures" width="400">](https://www.e65web.com.ng/work/eden-fashion-treasures/)<br>**Eden Fashion Treasures** | [<img src="assets/work/prompter-1-sm.webp" alt="E65 Prompter" width="400">](https://www.e65web.com.ng/work/e65-prompter/)<br>**E65 Prompter** |
-| [<img src="assets/work/qr-1-sm.webp" alt="E65 QR" width="400">](https://www.e65web.com.ng/work/e65-qr/)<br>**E65 QR** | |
+| [<img src="assets/work/qr-1-sm.webp" alt="E65 QR" width="400">](https://www.e65web.com.ng/work/e65-qr/)<br>**E65 QR** | [<img src="assets/work/ballotly-1-sm.webp" alt="Ballotly" width="400">](https://www.e65web.com.ng/work/ballotly/)<br>**Ballotly** |
 
 ## Built with
 

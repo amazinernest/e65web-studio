@@ -9,7 +9,7 @@
 ## Services
 - [Website Design and Development](https://www.e65web.com.ng/services/websites/): Company, school, church and foundation websites, designed from scratch and built to load on a weak network.
 - [Online Stores](https://www.e65web.com.ng/services/online-stores/): Shops that take payment by card or transfer, or straight into a WhatsApp chat.
-- [Web Apps and Platforms](https://www.e65web.com.ng/services/web-apps/): Portals, dashboards and software that runs in the browser. We run four of our own.
+- [Web Apps and Platforms](https://www.e65web.com.ng/services/web-apps/): Portals, dashboards and software that runs in the browser. We run five of our own.
 - [Mobile App Development](https://www.e65web.com.ng/services/mobile-apps/): Android and iPhone apps for businesses, schools and churches, from first sketch to the app store.
 - [UI/UX Design](https://www.e65web.com.ng/services/ui-ux-design/): Screens for websites and apps that people understand the first time they see them.
 - [SEO for Websites](https://www.e65web.com.ng/services/seo/): Getting your website read, understood and shown by Google and AI search.
@@ -37,6 +37,7 @@ Naira prices are for clients in Nigeria. Dollar prices are for clients elsewhere
 - [IJF Foundation](https://www.e65web.com.ng/work/ijf-foundation/): Helping young people in Imesi Ile learn, lead and succeed.
 - [Induc Nigeria](https://www.e65web.com.ng/work/induc-nigeria/): Five technical disciplines, explained in plain language.
 - [OMA Adolescent Foundation](https://www.e65web.com.ng/work/oma-adolescent-foundation/): Mental health and sex education for teenagers in Ogbomosho.
+- [Ballotly](https://www.e65web.com.ng/work/ballotly/): Online elections for unions, associations, churches and cooperatives. Built and run by E65web Studio.
 - [Lecture Register](https://www.e65web.com.ng/work/lecture-register/): Schedule a class, share a link and download the register. Built and run by E65web Studio.
 - [E65 Prompter](https://www.e65web.com.ng/work/e65-prompter/): A teleprompter that keeps your script close to your camera. Built and run by E65web Studio.
 - [E65 QR](https://www.e65web.com.ng/work/e65-qr/): A free QR code maker whose codes never expire. Built and run by E65web Studio.

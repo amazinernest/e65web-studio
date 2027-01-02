@@ -86,3 +86,4 @@ input:not([type=checkbox],[type=radio]),select,textarea{width:100%;border:2.500p
 .h1,.cta .h1{font-size:clamp(50px,15.4vw,110px)}.top{padding-top:118px}.top .wrap{grid-template-columns:minmax(0,1fr)}.ta{width:min(66vw,280px)}.top.sp .ta{order:-1;width:150px;margin-left:-10px}.csh{padding-top:112px}.shot{padding-right:0;margin-top:40px}.shot>img:first-child{border-width:7px;border-radius:18px 18px 0 0}.phn{width:31%;border-width:5px;border-radius:18px;bottom:-14%}
 .lgs{grid-template-columns:1fr 1fr;gap:38px 20px}.prod{min-height:0}.gd{min-height:360px;padding:28px}.fl details p{padding-right:0}.legal{padding-bottom:90px}.tm section h2{font-size:26px}.ext{font-size:18px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.g4 .prod:last-child:nth-child(odd){grid-column:1/-1}
