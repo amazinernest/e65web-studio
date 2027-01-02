@@ -39,16 +39,6 @@
   ],
   "redirects": [
     {
-      "source": "/work/ballotly/",
-      "destination": "/work/",
-      "permanent": false
-    },
-    {
-      "source": "/work/ballotly",
-      "destination": "/work/",
-      "permanent": false
-    },
-    {
       "source": "/services/social-media",
       "destination": "/services/",
       "permanent": true
